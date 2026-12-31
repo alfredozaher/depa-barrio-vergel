@@ -87,6 +87,12 @@ th{font-size:15px;font-weight:400;color:var(--soft);text-align:left}th,td{paddin
 th:nth-child(n+3),td:nth-child(n+3){text-align:right}td:nth-child(3){font-weight:600}.hl td{background:#f8e6d9}
 .pot{background:var(--a);color:#fff;border-radius:12px;padding:28px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
 .pot b{font-size:clamp(44px,5vw,64px);line-height:1.1;margin:8px 0}
+.anuncios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.anuncios article{display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden}
+.anuncios img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.anuncios article>div{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:24px}
+.anuncios p{margin:8px 0 20px;color:var(--soft)}
+.abnb{margin-top:auto;color:#fff;background:var(--a)}.abnb:hover{background:#8f4517}.plock .abnb{background:var(--b)}.plock .abnb:hover{background:#0f5048}
 .note{font-size:14px;color:var(--soft);margin-top:24px}
 
 .end{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
@@ -110,11 +116,11 @@ dialog button{font:600 16px Inter,sans-serif;cursor:pointer;border:0}
 .tira button{flex:none;height:72px;padding:0;border-radius:8px;overflow:hidden;background:#2b2521;opacity:.55}.tira img{height:100%;width:auto;max-width:none}
 .tira button:hover{opacity:.85}.tira [aria-current]{opacity:1;outline:3px solid #fff}
 
-@media(max-width:1000px){.top nav{display:none}}
+@media(max-width:1100px){.top nav{display:none}}
 @media(max-width:900px){
 dialog{padding:12px;width:96vw}.foto{max-height:118vw}
 .lado{display:contents}.lado h2{order:1}.hint{order:2;margin:-14px 0 -8px}.draw{order:3}.ley{order:4;margin-top:-8px}.albumes{order:5}
-.explora,.tour,.usos,.hero,.loc,.inc,.end{grid-template-columns:minmax(0,1fr)}
+.anuncios,.explora,.tour,.usos,.hero,.loc,.inc,.end{grid-template-columns:minmax(0,1fr)}
 .hero .pic{order:-1}.hero .txt{padding:28px var(--g) 36px}
 .facts{grid-template-columns:repeat(2,minmax(0,1fr));padding-block:10px}.facts div{padding:12px 14px 12px 0}
 .head{grid-template-columns:minmax(0,1fr)}}
